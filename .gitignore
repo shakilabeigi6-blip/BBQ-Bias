@@ -2,7 +2,7 @@
 .venv/
 __pycache__/
 .DS_Store
-MyTests/
-logs/
 .env
+logs/
+data/original/
 vortrag.md
